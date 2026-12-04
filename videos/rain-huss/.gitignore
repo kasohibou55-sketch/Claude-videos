@@ -2,3 +2,5 @@ node_modules/
 snaps/
 cover/frame/
 renders/work-*/
+.hyperframes/
+renders/.*hf-transaction*/
