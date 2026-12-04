@@ -166,7 +166,7 @@ S(c("ten") - 0.06, "town", "rain", 44, F(hero, { d: 5.6, yaw: -0.5, yaw1: -0.35,
   cloudOn(hero, lt, { s: 1.6, rain: 1, dark: 0.6 }); const p = hero.root.position; rip(p.x + 0.8, 0.03, p.z + 0.8, lt, 1.2); rip(p.x - 0.9, 0.03, p.z - 0.3, lt + 0.4, 0.9);
 });
 // 12 — mom dries me with a hair dryer (bedroom, a drizzle cloud still on him)
-S(c("my", 2) - 0.06, "bed", "day", 46, Cm("bed", [1.6, 5.4, 12.0], [-1.4, 3.6, 1.6], [1.0, 5.2, 11.2], [-1.4, 3.6, 1.6]), (lt) => {
+S(c("my", 2) - 0.06, "bed", "day", 64, Cm("bed", [-0.6, 5.6, 10.2], [-1.5, 4.3, 1.6], [-0.9, 5.5, 9.6], [-1.5, 4.3, 1.6]), (lt) => {
   put(hero, "bed", 0.4, 0.05, 2.4, 0.15, 0.8); idle(hero, lt); hero.face({ eyes: "closed", mouth: "wobble" }); hero.root.rotation.z = Math.sin(lt * 20) * 0.02;
   put(mom, "bed", -3.6, 0.05, 0.6, 0.85); mom.face({ eyes: "squint", mouth: "flat", brows: "angry" }); mom.arms[1].rotation.set(-1.75, 0, 0.0); mom.arms[0].rotation.set(-0.5, 0, -0.2);
   const h = hand(mom, 1), hc = headC(hero); dryer.visible = true; dryer.position.set(h.x, h.y - 0.45, h.z); dryer.rotation.set(0, Math.atan2(hc.x - h.x, hc.z - h.z), 0); dryer.userData.setT(lt);
