@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "historyId": "b5de7bea-3b11-4561-9f94-0f8f6af299c8",
+  "currentRevision": "a8f80edb-a71b-4f18-9b5d-0591e34bc927",
+  "pendingChanges": false,
+  "files": {
+    "assets/Montserrat.ttf": {
+      "hash": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
+      "content": "/root/.cache/hyperframes/history/b5de7bea-3b11-4561-9f94-0f8f6af299c8/blobs/0f/0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7"
+    },
+    "assets/bg.png": {
+      "hash": "b8cadd922b8549be0884c0d127cc2914add886138a898d0de59178b609340648",
+      "content": "/root/.cache/hyperframes/history/b5de7bea-3b11-4561-9f94-0f8f6af299c8/blobs/b8/b8cadd922b8549be0884c0d127cc2914add886138a898d0de59178b609340648"
+    },
+    "assets/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/root/.cache/hyperframes/history/b5de7bea-3b11-4561-9f94-0f8f6af299c8/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "index.html": {
+      "hash": "8a535ce1dfc6eef93732e937faab33db38792b5f5a9505086e6dcb62435ff352",
+      "content": "/root/.cache/hyperframes/history/b5de7bea-3b11-4561-9f94-0f8f6af299c8/blobs/8a/8a535ce1dfc6eef93732e937faab33db38792b5f5a9505086e6dcb62435ff352"
+    }
+  },
+  "revisions": {
+    "ee308b52-7f08-418f-af3a-f42e1ef38a3b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796390028801,
+      "endedAt": 1796390028802,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/b5de7bea-3b11-4561-9f94-0f8f6af299c8/blobs/f9/f939a2ebd1927fadb6e8eaf694f2d2d0cfd55fd27915a09710ace047b38afbbd",
+          "after": "/root/.cache/hyperframes/history/b5de7bea-3b11-4561-9f94-0f8f6af299c8/blobs/52/528312a45edea20884beb88e88f5780a2ace7a41482b002fb85a54930bd0ae09"
+        }
+      }
+    },
+    "a8f80edb-a71b-4f18-9b5d-0591e34bc927": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796390041832,
+      "endedAt": 1796390041833,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/b5de7bea-3b11-4561-9f94-0f8f6af299c8/blobs/52/528312a45edea20884beb88e88f5780a2ace7a41482b002fb85a54930bd0ae09",
+          "after": "/root/.cache/hyperframes/history/b5de7bea-3b11-4561-9f94-0f8f6af299c8/blobs/8a/8a535ce1dfc6eef93732e937faab33db38792b5f5a9505086e6dcb62435ff352"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "a8f80edb-a71b-4f18-9b5d-0591e34bc927",
+      "id": "4afffec1-0966-4a14-bff5-f40be76ee4e5-1"
+    },
+    "revisions": {
+      "ee308b52-7f08-418f-af3a-f42e1ef38a3b": [],
+      "a8f80edb-a71b-4f18-9b5d-0591e34bc927": [
+        {
+          "scope": "full",
+          "id": "4afffec1-0966-4a14-bff5-f40be76ee4e5-0",
+          "image": "/home/user/Claude-videos/videos/rain-huss/snaps/c34/frame-00-at-0.5s.png",
+          "time": 0.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1440,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796390043869,
+          "contentHash": "14f6e50141337bf3579af8d64a4b6031a6d0c599ee34926f2820338cf9c40616",
+          "revision": "a8f80edb-a71b-4f18-9b5d-0591e34bc927",
+          "inputFingerprint": "ede8cff088240d51fbd78ccbbf4b48d8345ce6996bf14f471a8d7fa63fccc054",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "4afffec1-0966-4a14-bff5-f40be76ee4e5-1",
+          "image": "/home/user/Claude-videos/videos/rain-huss/snaps/c34/frame-01-at-0.95s.png",
+          "time": 0.95,
+          "metadata": {
+            "width": 1080,
+            "height": 1440,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796390043869,
+          "contentHash": "14f6e50141337bf3579af8d64a4b6031a6d0c599ee34926f2820338cf9c40616",
+          "revision": "a8f80edb-a71b-4f18-9b5d-0591e34bc927",
+          "inputFingerprint": "ede8cff088240d51fbd78ccbbf4b48d8345ce6996bf14f471a8d7fa63fccc054",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  }
+}
