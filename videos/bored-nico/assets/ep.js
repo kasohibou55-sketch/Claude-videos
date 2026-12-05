@@ -366,7 +366,7 @@ S(c("it", 6) - 0.06, "town", "storm", 70, Push("town", [HOUSE.x + 1, 7.8, -12.8]
   POST = () => who.forEach(([ch]) => boatIn(ch, 1, 0.7)); rainAround(X.town + HOUSE.x, -8, lt, 0.5);
 });
 // 29 — with paper boats: Kevin holds his paper boat up high
-S(c("paper") - 0.06, "town", "storm", 46, F(kevin, { d: 5.4, d1: 4.8, yaw: 0.3, dy: 0.6, ly: 0.2 }), (lt) => {
+S(c("paper") - 0.06, "town", "storm", 46, F(kevin, { d: 4.4, d1: 4.0, yaw: 0.3, dy: 0.6, ly: 0.2 }), (lt) => {
   put(kevin, "town", HOUSE.x - 1.8, 0.38, -5.6, Math.PI + 0.25, 0.8); kevin.face(LAUGH); kevin.arms[0].rotation.set(-2.7, 0, -0.35); kevin.arms[1].rotation.set(-2.7, 0, 0.35);
   POST = () => { const a = hand(kevin, 0), b = hand(kevin, 1); const p = pboat(); p.scale.setScalar(1.1); p.position.copy(a).add(b).multiplyScalar(0.5).add(V(0, 0.05, 0)); p.rotation.set(0, kevin.root.rotation.y + Math.PI / 2, 0); sparkle(p.position.clone().add(V(0, 0.8, 0)), lt, 1.4, 6, 0.3); };
   rainAround(X.town + HOUSE.x, -8, lt, 0.4);
