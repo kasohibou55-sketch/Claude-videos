@@ -581,5 +581,6 @@ function renderAt(t) {
   caption(t);
   document.getElementById("flash").style.opacity = FLASH;
 }
-window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
-(async () => { await buildSets(scene); indexNight(); at0(busP, -24, 0.38, -7.6); SETS.town.add(busP); FLOW.forEach((f, i) => { const P = [[-11, -7.5], [-9.5, -3.5], [1, -7], [2.5, -3], [-12.5, -1], [3.5, 0.5]][i]; at0(f, P[0], 0, P[1]); SETS.yard.add(f); }); at0(livingWater, 0, 1.1, 0); SETS.living.add(livingWater); at0(streetWater, 0, STREET_Y, 0); SETS.town.add(streetWater); at0(blanketP, 0, 0, -9); SETS.hills.add(blanketP); { const nb = new THREE.Box3().setFromObject(REF.night); REF.alarm.position.set((nb.min.x + nb.max.x) / 2 - X.bed, nb.max.y, (nb.min.z + nb.max.z) / 2); REF.alarm.rotation.y = -0.35; } await document.fonts.ready; ready = true; renderAt(window.__hfThreeTime || 0); window.__sceneReady && window.__sceneReady(); })();
+const T0 = window.T0 || 0;
+window.addEventListener("hf-seek", (e) => renderAt(e.detail.time + T0));
+(async () => { await buildSets(scene); indexNight(); at0(busP, -24, 0.38, -7.6); SETS.town.add(busP); FLOW.forEach((f, i) => { const P = [[-11, -7.5], [-9.5, -3.5], [1, -7], [2.5, -3], [-12.5, -1], [3.5, 0.5]][i]; at0(f, P[0], 0, P[1]); SETS.yard.add(f); }); at0(livingWater, 0, 1.1, 0); SETS.living.add(livingWater); at0(streetWater, 0, STREET_Y, 0); SETS.town.add(streetWater); at0(blanketP, 0, 0, -9); SETS.hills.add(blanketP); { const nb = new THREE.Box3().setFromObject(REF.night); REF.alarm.position.set((nb.min.x + nb.max.x) / 2 - X.bed, nb.max.y, (nb.min.z + nb.max.z) / 2); REF.alarm.rotation.y = -0.35; } await document.fonts.ready; ready = true; renderAt((window.__hfThreeTime || 0) + T0); window.__sceneReady && window.__sceneReady(); })();
