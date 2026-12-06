@@ -1,6 +1,3 @@
-node_modules/
-snaps/
-cover/frame/
-renders/work-*/
-.hyperframes/
-renders/.*hf-transaction*/
+renders/part*.mp4
+renders/work-*
+renders/.*
