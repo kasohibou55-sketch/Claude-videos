@@ -27,7 +27,7 @@ Solides : la voiture de Lorz (abandon vers le mile 9), strychnine/brandy/œufs p
 **Description**
 St. Louis, 1904. 32 men start the Olympic marathon in 90°F heat, on dusty roads, with barely any water. One rides in a car, one is given strychnine, one falls asleep, and one gets chased by a dog. Only 14 finish.
 
-What's solid: Fred Lorz's car ride, and the strychnine and brandy given to Thomas Hicks. What's shaky: Félix Carvajal's rotten apples and Len Taunyane's dog, which some historians doubt.
+What's solid: Fred Lorz's car ride, and the strychnine and brandy given to Thomas Hicks. What's shaky: Félix Carvajal's rotten apples and Len Taunyane's dog, which may be legends.
 
 Sources:
 Smithsonian Magazine: https://www.smithsonianmag.com/history/the-1904-olympic-marathon-may-have-been-the-strangest-ever-14910747/
