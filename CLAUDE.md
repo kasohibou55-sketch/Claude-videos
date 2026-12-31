@@ -54,6 +54,7 @@ Titres fidèles au contenu, et pas toujours la même tournure d'une vidéo à l'
 | Date | Sujet | Accroche | Structure | Fin | Style visuel | Voix |
 |---|---|---|---|---|---|---|
 | 2026-12-31 | Pourquoi l'eau n'entre pas dans l'hôtel sous-marin | Un trou dans le sol, question directe | Enquête : question, expérience à la maison, faille, réponse, prix à payer, avis | Renversement (le trou est une jauge), boucle sur la première image | Maquette 3D en coupe, corail/moutarde/turquoise, sous-titres par groupes | Kokoro am_michael |
+| 2026-12-31 | Le marathon olympique de 1904 | Quatre coureurs présentés, « place your bet » | Pari : une histoire par coureur en parallèle, puis tirage des résultats | Tri vrai / légende et choix personnel (« I've decided to believe in the apples ») | Affiche rétro à contours encrés, campagne jaune/vert et stade, bandes de papier, tickets et tampons, ragtime | Kokoro am_puck |
 
 Trame interdite (celle de la référence @youbuiltit) : « If you X, you have a Y » ->
 suite de « But... So... » -> « This is real » -> « please never... » -> « Congratulations ».
