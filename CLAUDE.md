@@ -44,6 +44,7 @@ SI le fond de chaque vidéo est réellement différent et apporte quelque chose.
 ## Journal des vidéos (à compléter à chaque livraison)
 | Date | Sujet | Accroche | Structure | Fin | Style visuel | Voix |
 |---|---|---|---|---|---|---|
+| 2026-12-31 | Pourquoi l'eau n'entre pas dans l'hôtel sous-marin | Un trou dans le sol, question directe | Enquête : question, expérience à la maison, faille, réponse, prix à payer, avis | Renversement (le trou est une jauge), boucle sur la première image | Maquette 3D en coupe, corail/moutarde/turquoise, sous-titres par groupes | Kokoro am_michael |
 
 Trame interdite (celle de la référence @youbuiltit) : « If you X, you have a Y » ->
 suite de « But... So... » -> « This is real » -> « please never... » -> « Congratulations ».
