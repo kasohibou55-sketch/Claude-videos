@@ -41,6 +41,15 @@ SI le fond de chaque vidéo est réellement différent et apporte quelque chose.
   réaliste ou une musique générée par IA ; non pour une animation clairement non réaliste.
 - Ne pas produire en série des variantes d'une même vidéo.
 
+## À donner avec CHAQUE vidéo (demande de l'utilisateur)
+Sans attendre qu'il le demande, prêt à copier-coller, dans la langue de la vidéo :
+- 5 titres différents (moins de 60 caractères si possible), avec le meilleur indiqué ;
+- la description, avec les sources ;
+- 3 à 5 hashtags ;
+- un commentaire à épingler ;
+- la réponse à mettre pour « Utilisation de l'IA ».
+Titres fidèles au contenu, et pas toujours la même tournure d'une vidéo à l'autre.
+
 ## Journal des vidéos (à compléter à chaque livraison)
 | Date | Sujet | Accroche | Structure | Fin | Style visuel | Voix |
 |---|---|---|---|---|---|---|
